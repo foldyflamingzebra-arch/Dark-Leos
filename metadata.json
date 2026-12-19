@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne Vigil",
+  "description": "A realistic 3D dark-fantasy night knight boss-fighting game with telegraphed boss dashes, parries, and atmospheric moonlight combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
